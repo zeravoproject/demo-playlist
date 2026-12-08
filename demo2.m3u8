@@ -25,32 +25,34 @@ https://www.nasa.gov/live/
 # MOVIES | ANIMATION
 # ==========================================
 
-#EXTINF:-1 tvg-id="bigbuckbunny" tvg-name="Big Buck Bunny" tvg-logo="https://peach.blender.org/wp-content/uploads/title_anouncement.jpg" group-title="MOVIES | Animation",Big Buck Bunny (2008)
+#EXTINF:-1 tvg-id="bigbuckbunny" tvg-name="Big Buck Bunny" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="MOVIES | Animation",Big Buck Bunny (2008)
 https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="sintel" tvg-name="Sintel" tvg-logo="https://durian.blender.org/wp-content/uploads/2010/05/sintel_poster.jpg" group-title="MOVIES | Animation",Sintel (2010)
+#EXTINF:-1 tvg-id="sintel" tvg-name="Sintel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="MOVIES | Animation",Sintel (2010)
 https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="elephantsdream" tvg-name="Elephants Dream" tvg-logo="https://orange.blender.org/wp-content/themes/orange/images/ed_header.jpg" group-title="MOVIES | Animation",Elephants Dream (2006)
+#EXTINF:-1 tvg-id="elephantsdream" tvg-name="Elephants Dream" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/ElephantsDreamPoster.jpg" group-title="MOVIES | Animation",Elephants Dream (2006)
 https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="spring" tvg-name="Spring" tvg-logo="https://studio.blender.org/static/images/logo.svg" group-title="MOVIES | Fantasy",Spring (2019)
+#EXTINF:-1 tvg-id="spring" tvg-name="Spring" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/25/Spring2019AlphaPosterBlender.jpg" group-title="MOVIES | Fantasy",Spring (2019)
 https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="tears-of-steel" tvg-name="Tears of Steel" tvg-logo="https://mango.blender.org/wp-content/uploads/2012/05/tears_of_steel_poster.jpg" group-title="MOVIES | Sci-Fi",Tears of Steel (2012)
+#EXTINF:-1 tvg-id="tears-of-steel" tvg-name="Tears of Steel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="MOVIES | Sci-Fi",Tears of Steel (2012)
 https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="sprite-fright" tvg-name="Sprite Fright" tvg-logo="https://studio.blender.org/static/images/logo.svg" group-title="MOVIES | Horror Comedy",Sprite Fright (2021)
+#EXTINF:-1 tvg-id="sprite-fright" tvg-name="Sprite Fright" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Sprite_Fright-movie_poster.jpg" group-title="MOVIES | Horror Comedy",Sprite Fright (2021)
 https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
+
 
 # ==========================================
 # SERIES | ANIMATION
 # ==========================================
 
-#EXTINF:-1 tvg-id="caminandes-s01e01" tvg-name="Caminandes S01E01" tvg-logo="https://studio.blender.org/static/images/logo.svg" group-title="SERIES | Animation",Caminandes S01E01
-https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="caminandes-s01e02" tvg-name="Caminandes S01E02" tvg-logo="https://studio.blender.org/static/images/logo.svg" group-title="SERIES | Animation",Caminandes S01E02
-https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="caminandes-s01e03" tvg-name="Caminandes S01E03" tvg-logo="https://studio.blender.org/static/images/logo.svg" group-title="SERIES | Animation",Caminandes S01E03
-https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="blender-shorts-s01e01" tvg-name="Blender Shorts S01E01" tvg-logo="https://studio.blender.org/static/images/logo.svg" group-title="SERIES | Demo",Blender Shorts S01E01
-https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="blender-shorts-s01e02" tvg-name="Blender Shorts S01E02" tvg-logo="https://studio.blender.org/static/images/logo.svg" group-title="SERIES | Demo",Blender Shorts S01E02
-https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
-#EXTINF:-1 tvg-id="blender-shorts-s01e03" tvg-name="Blender Shorts S01E03" tvg-logo="https://studio.blender.org/static/images/logo.svg" group-title="SERIES | Demo",Blender Shorts S01E03
-https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4
+#EXTINF:-1 tvg-id="caminandes-s01e01" tvg-name="Caminandes S01E01 - Llama Drama" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/Pablo_Vazquez_-_Caminandes_-_Episode_1_-_Llama_Drama_-_Cover_thumbnail.png" group-title="SERIES | Animation",Caminandes S01E01 - Llama Drama
+https://test-videos.co.uk
+#EXTINF:-1 tvg-id="caminandes-s01e02" tvg-name="Caminandes S01E02 - Gran Dillama" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/Blender_Foundation_-_Caminandes_-_Episode_2_-_Gran_Dillama_-_Cover_thumbnail.png" group-title="SERIES | Animation",Caminandes S01E02 - Gran Dillama
+https://test-videos.co.uk
+#EXTINF:-1 tvg-id="caminandes-s01e03" tvg-name="Caminandes S01E03 - Llamigos" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/Blender_Foundation_-_Caminandes_-_Episode_3_-_Llamigos_-_Cover_thumbnail.png" group-title="SERIES | Animation",Caminandes S01E03 - Llamigos
+https://test-videos.co.uk
+
+#EXTINF:-1 tvg-id="blender-shorts-s01e01" tvg-name="Blender Shorts S01E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e4/Blender_badge.png" group-title="SERIES | Demo",Blender Shorts S01E01
+https://test-videos.co.uk
+#EXTINF:-1 tvg-id="blender-shorts-s01e02" tvg-name="Blender Shorts S01E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e4/Blender_badge.png" group-title="SERIES | Demo",Blender Shorts S01E02
+https://test-videos.co.uk
+#EXTINF:-1 tvg-id="blender-shorts-s01e03" tvg-name="Blender Shorts S01E03" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e4/Blender_badge.png" group-title="SERIES | Demo",Blender Shorts S01E03
+https://test-videos.co.uk
